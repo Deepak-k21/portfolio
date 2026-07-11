@@ -90,8 +90,9 @@ const WhatIDo = () => {
               <h3>DEVELOP</h3>
               <h4>Description</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae.
+                Full-stack software engineer specializing in building scalable
+                web applications and robust APIs. Proficient in modern
+                JavaScript ecosystems and Python-based backend frameworks.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
@@ -132,8 +133,10 @@ const WhatIDo = () => {
               <h3>DESIGN</h3>
               <h4>Description</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae
+                User experience and visual designer focused on creating
+                intuitive, user-centered digital products. Specializing in
+                wireframing, interactive prototyping, and building scalable
+                design systems.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
