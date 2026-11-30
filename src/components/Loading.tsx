@@ -45,8 +45,19 @@ const Loading = ({ percent }: { percent: number }) => {
   return (
     <>
       <div className="loading-header">
-        <a href="/#" className="loader-title" data-cursor="disable">
-          Logo
+        <a
+          href="/#"
+          className="loader-title"
+          data-cursor="disable"
+          aria-label="Deepak K"
+        >
+          <img
+            src="/images/profile.jpg"
+            alt="Deepak K"
+            className="site-logo"
+            width={48}
+            height={48}
+          />
         </a>
         <div className={`loaderGame ${clicked && "loader-out"}`}>
           <div className="loaderGame-container">
