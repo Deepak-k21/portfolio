@@ -124,11 +124,11 @@ body {
 
 /* Profile photo used as the site logo (navbar and loading screen). */
 .site-logo {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
+  width: 44px;
+  height: auto;
+  aspect-ratio: 300 / 370;
+  border-radius: 10px;
   object-fit: cover;
-  object-position: center;
   border: 2px solid var(--accentColor);
   box-shadow: 0 0 18px rgba(194, 164, 255, 0.45);
   transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -140,7 +140,6 @@ a:hover > .site-logo {
 }
 @media only screen and (min-width: 1200px) {
   .site-logo {
-    width: 52px;
-    height: 52px;
+    width: 58px;
   }
 }

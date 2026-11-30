@@ -29,3 +29,17 @@
     min-height: 180px;
   }
 }
+/*
+ * Mobile / tablet layout (matches the 1024px switch in MainContainer): here the
+ * 3D character and its dark fade-out layers scroll inside #smooth-wrapper and
+ * would hide the band on the first screen. Lift the band above them and blend
+ * it with "screen": it can only lighten what is underneath, so dark fades show
+ * the lines while white text stays exactly white and nothing moves or blocks taps.
+ */
+@media only screen and (max-width: 1024px) {
+  .rising-lines {
+    z-index: 3;
+    mix-blend-mode: screen;
+    opacity: 0.85;
+  }
+}

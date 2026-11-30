@@ -55,8 +55,8 @@ const Loading = ({ percent }: { percent: number }) => {
             src="/images/profile.jpg"
             alt="Deepak K"
             className="site-logo"
-            width={48}
-            height={48}
+            width={300}
+            height={370}
           />
         </a>
         <div className={`loaderGame ${clicked && "loader-out"}`}>
