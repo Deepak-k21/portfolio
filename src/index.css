@@ -121,3 +121,25 @@ body {
     font-size: 40px;
   }
 }
+
+/* Profile photo used as the site logo (navbar and loading screen). */
+.site-logo {
+  width: 44px;
+  height: auto;
+  aspect-ratio: 300 / 370;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 2px solid var(--accentColor);
+  box-shadow: 0 0 18px rgba(194, 164, 255, 0.45);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: block;
+}
+a:hover > .site-logo {
+  transform: scale(1.06);
+  box-shadow: 0 0 26px rgba(194, 164, 255, 0.7);
+}
+@media only screen and (min-width: 1200px) {
+  .site-logo {
+    width: 58px;
+  }
+}

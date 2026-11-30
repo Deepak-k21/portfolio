@@ -42,8 +42,19 @@ const Navbar = () => {
   return (
     <>
       <div className="header">
-        <a href="/#" className="navbar-title" data-cursor="disable">
-          Logo
+        <a
+          href="/#"
+          className="navbar-title"
+          data-cursor="disable"
+          aria-label="Deepak K, back to top"
+        >
+          <img
+            src="/images/profile.jpg"
+            alt="Deepak K"
+            className="site-logo"
+            width={300}
+            height={370}
+          />
         </a>
         <a
           href="mailto:deepak.k.aiml.2023@snsct.org"
