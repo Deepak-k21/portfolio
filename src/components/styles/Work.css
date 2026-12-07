@@ -208,3 +208,18 @@
     height: auto;
   }
 }
+
+/* "(Main Projects)" label and project count under the title. */
+.work-section h2 .work-sub {
+  font-size: 0.4em;
+  font-weight: 400;
+  color: #adacac;
+  letter-spacing: 1px;
+  vertical-align: middle;
+}
+.work-count {
+  margin: -6px 0 10px;
+  font-size: 16px;
+  letter-spacing: 1px;
+  color: var(--accentColor);
+}

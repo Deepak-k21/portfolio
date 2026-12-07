@@ -50,8 +50,9 @@ const Work = () => {
     <div className="work-section" id="work">
       <div className="work-container section-container">
         <h2>
-          My <span>Work</span>
+          My <span>Work</span> <small className="work-sub">(Main Projects)</small>
         </h2>
+        <p className="work-count">25+ projects built · a few highlights below</p>
         <div className="work-flex">
           {[
             {
@@ -69,67 +70,11 @@ const Work = () => {
               link: "https://github.com/Deepak-k21/Jai_Home_Needs",
             },
             {
-              name: "Bolo Register",
-              category: "Voice-First Health Register",
-              tools: "Next.js, TypeScript, Web Speech API, 8 Indian languages",
-              image: "/images/bolo-register.webp",
-              link: "https://github.com/Deepak-k21/Bolo_Register",
-            },
-            {
-              name: "Railway Pantry",
-              category: "Pantry Ordering & Stock App",
-              tools: "React, Express, PostgreSQL, Razorpay, QR scanning",
-              image: "/images/railway-pantry.webp",
-              link: "https://github.com/Deepak-k21/railway_pantry",
-            },
-            {
-              name: "QR Medic",
-              category: "Emergency Medical QR System",
-              tools: "React, React Three Fiber, Framer Motion, Recharts",
-              image: "/images/qr-medic.webp",
-              link: "https://github.com/Deepak-k21/QR_Medic",
-            },
-            {
               name: "APJ Certification",
               category: "Client Project · Training Platform",
               tools: "Next.js, Cloudflare D1, Drizzle, shadcn/ui",
               image: "/images/apj-certification.webp",
-              link: "https://github.com/Deepak-k21/apj_certification",
-            },
-            {
-              name: "Vanmoh Life",
-              category: "Client Project · Finance Portal",
-              tools: "HTML, CSS, JavaScript, member portal, mobile layout",
-              image: "/images/vanmoh-life.webp",
-              link: "https://github.com/Deepak-k21/vanmoh_life",
-            },
-            {
-              name: "Article Summarizer",
-              category: "AI Project",
-              tools: "Python, FastAPI, Claude API, SSRF-safe URL fetching",
-              image: "/images/article-summarizer.webp",
-              link: "https://github.com/Deepak-k21/SUMMARIZE-ARTICLE",
-            },
-            {
-              name: "Speech-to-Text",
-              category: "AI Project",
-              tools: "Python, Whisper, wav2vec2, Gradio, subtitle export",
-              image: "/images/speech-to-text.webp",
-              link: "https://github.com/Deepak-k21/SPEECH-TO-TEXT",
-            },
-            {
-              name: "LSTM Text Generator",
-              category: "AI Project",
-              tools: "PyTorch, FastAPI, Docker, GitHub Actions CI",
-              image: "/images/lstm-text-generator.webp",
-              link: "https://github.com/Deepak-k21/LSMT-TEXT-GENERATOR",
-            },
-            {
-              name: "Customer Segmentation",
-              category: "ML Project",
-              tools: "scikit-learn K-Means, FastAPI, React, MongoDB",
-              image: "/images/customer-segmentation.webp",
-              link: "https://github.com/Deepak-k21/Customer_Segmentation_for_Personalization",
+              link: "https://apjcertification.com/",
             },
             {
               name: "Competitor AI",
