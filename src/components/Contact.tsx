@@ -1,73 +1,45 @@
-import { MdArrowOutward, MdCopyright } from "react-icons/md";
-import "./styles/Contact.css";
+import { FiArrowUpRight, FiGithub, FiInstagram, FiLinkedin, FiMail, FiPhone } from "react-icons/fi";
+import { FaXTwitter } from "react-icons/fa6";
+import Reveal from "./Reveal";
 
-const Contact = () => {
-  return (
-    <div className="contact-section section-container" id="contact">
-      <div className="contact-container">
-        <h3>Contact</h3>
-        <div className="contact-flex">
-          <div className="contact-box">
-            <h4>Email</h4>
-            <p>
-              <a href="mailto:deepak.k.aiml.2023@snsct.org" data-cursor="disable">
-                deepak.k.aiml.2023@snsct.org
-              </a>
-            </p>
-            <h4>Phone</h4>
-            <p>
-              <a href="tel:+918122766882" data-cursor="disable">
-                +91 81227 66882
-              </a>
-            </p>
-          </div>
-          <div className="contact-box">
-            <h4>Social</h4>
-            <a
-              href="https://github.com/Deepak-k21"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Github <MdArrowOutward />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/deepak-k-e/"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Linkedin <MdArrowOutward />
-            </a>
-            <a
-              href="https://x.com/Deepak132157721"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Twitter <MdArrowOutward />
-            </a>
-            <a
-              href="https://www.instagram.com/_d_e_e_p_a_k_2005?igsh=Z2Nlemt3bXZucDM1"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Instagram <MdArrowOutward />
-            </a>
-          </div>
-          <div className="contact-box">
-            <h2>
-              Designed and Developed <br /> by <span>Deepak K</span>
-            </h2>
-            <h5>
-              <MdCopyright /> 2026
-            </h5>
-          </div>
-        </div>
+const socials = [
+  { href: "https://github.com/Deepak-k21", label: "GitHub", icon: <FiGithub /> },
+  { href: "https://www.linkedin.com/in/deepak-k-e/", label: "LinkedIn", icon: <FiLinkedin /> },
+  { href: "https://x.com/Deepak132157721", label: "X", icon: <FaXTwitter /> },
+  { href: "https://www.instagram.com/_d_e_e_p_a_k_2005", label: "Instagram", icon: <FiInstagram /> },
+];
+
+const Contact = () => (
+  <section className="section contact" id="contact">
+    <Reveal className="contact__card">
+      <p className="eyebrow">Contact</p>
+      <h2 className="contact__title">
+        Got an idea?
+        <br />
+        <span className="grad">Let's build it.</span>
+      </h2>
+      <p className="section__lede">Freelance projects, full-time roles or just a good conversation about 3D and AI. My inbox is open.</p>
+      <div className="contact__actions">
+        <a className="btn btn--primary btn--big" href="mailto:deepak.k.aiml.2023@snsct.org">
+          <FiMail /> deepak.k.aiml.2023@snsct.org
+        </a>
+        <a className="btn btn--ghost btn--big" href="tel:+918122766882">
+          <FiPhone /> +91 81227 66882
+        </a>
       </div>
-    </div>
-  );
-};
+      <div className="contact__socials">
+        {socials.map((s) => (
+          <a key={s.label} href={s.href} target="_blank" rel="noreferrer">
+            {s.icon} {s.label} <FiArrowUpRight />
+          </a>
+        ))}
+      </div>
+    </Reveal>
+    <footer className="footer">
+      <span>© {new Date().getFullYear()} Deepak K. Designed and built by me.</span>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </section>
+);
 
 export default Contact;
