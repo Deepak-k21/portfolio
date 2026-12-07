@@ -50,10 +50,39 @@ const Work = () => {
     <div className="work-section" id="work">
       <div className="work-container section-container">
         <h2>
-          My <span>Work</span>
+          My <span>Work</span> <small className="work-sub">(Main Projects)</small>
         </h2>
+        <p className="work-count">25+ projects built · a few highlights below</p>
         <div className="work-flex">
           {[
+            {
+              name: "AgriVerse",
+              category: "3D Farm Equipment Marketplace",
+              tools: "Three.js, procedural 3D world, cart and checkout, Vercel",
+              image: "/images/agriverse.webp",
+              link: "https://agricultureworldin4d.vercel.app/",
+            },
+            {
+              name: "Jai Home Needs",
+              category: "Quick-Commerce Storefront",
+              tools: "React, Motion, Tamil search, live order tracking, shop admin",
+              image: "/images/jai-home-needs.webp",
+              link: "https://github.com/Deepak-k21/Jai_Home_Needs",
+            },
+            {
+              name: "APJ Certification",
+              category: "Client Project · Training Platform",
+              tools: "Next.js, Cloudflare D1, Drizzle, shadcn/ui",
+              image: "/images/apj-certification.webp",
+              link: "https://apjcertification.com/",
+            },
+            {
+              name: "Competitor AI",
+              category: "AI Project",
+              tools: "Python, FastAPI, AI agent, PDF strategy reports",
+              image: "/images/competitor-ai.webp",
+              link: "https://github.com/Deepak-k21/competitor_ai",
+            },
             {
               name: "Arul Associates",
               category: "Client-Based Live Project",
@@ -93,7 +122,7 @@ const Work = () => {
             <div className="work-box" key={index}>
               <div className="work-info">
                 <div className="work-title">
-                  <h3>0{index + 1}</h3>
+                  <h3>{String(index + 1).padStart(2, "0")}</h3>
                   <div>
                     <h4>{project.name}</h4>
                     <p>{project.category}</p>

@@ -93,3 +93,18 @@ a.contact-social {
     width: calc(100% - 25px);
   }
 }
+
+/* Social links with brand logos. */
+a.contact-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  padding-bottom: 6px;
+  width: fit-content;
+}
+.contact-mail {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}

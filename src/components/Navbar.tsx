@@ -1,12 +1,19 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import HoverLinks from "./HoverLinks";
 import { gsap } from "gsap";
 import { ScrollSmoother } from "gsap/ScrollSmoother";
 import "./styles/Navbar.css";
 
 gsap.registerPlugin(ScrollSmoother as any, ScrollTrigger);
 export let smoother: ScrollSmoother;
+
+const links = [
+  { href: "#work", label: "Work" },
+  { href: "#about", label: "About" },
+  { href: "#skills", label: "Skills" },
+  { href: "#experience", label: "Experience" },
+  { href: "#contact", label: "Contact" },
+];
 
 const Navbar = () => {
   useEffect(() => {
@@ -39,6 +46,7 @@ const Navbar = () => {
       ScrollSmoother.refresh(true);
     });
   }, []);
+  const [open, setOpen] = useState(false);
   return (
     <>
       <div className="header">
@@ -50,36 +58,40 @@ const Navbar = () => {
         >
           <img
             src="/images/profile.jpg"
-            alt="Deepak K"
+            alt=""
             className="site-logo"
             width={300}
             height={370}
           />
+          <span>Deepak K</span>
         </a>
+        <ul className={open ? "nav-open" : ""}>
+          {links.map((l) => (
+            <li key={l.href}>
+              <a data-href={l.href} href={l.href} onClick={() => setOpen(false)}>
+                {l.label}
+              </a>
+            </li>
+          ))}
+        </ul>
         <a
-          href="mailto:deepak.k.aiml.2023@snsct.org"
-          className="navbar-connect"
+          className="navbar-resume"
+          href="/Deepak_Resume.pdf"
+          target="_blank"
+          rel="noreferrer"
           data-cursor="disable"
         >
-          deepak.k.aiml.2023@snsct.org
+          Résumé
         </a>
-        <ul>
-          <li>
-            <a data-href="#about" href="#about">
-              <HoverLinks text="ABOUT" />
-            </a>
-          </li>
-          <li>
-            <a data-href="#work" href="#work">
-              <HoverLinks text="WORK" />
-            </a>
-          </li>
-          <li>
-            <a data-href="#contact" href="#contact">
-              <HoverLinks text="CONTACT" />
-            </a>
-          </li>
-        </ul>
+        <button
+          className="navbar-toggle"
+          aria-label={open ? "Close menu" : "Open menu"}
+          aria-expanded={open}
+          onClick={() => setOpen(!open)}
+        >
+          <span />
+          <span />
+        </button>
       </div>
 
       <div className="landing-circle1"></div>

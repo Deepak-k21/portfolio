@@ -1,10 +1,5 @@
-import {
-  FaGithub,
-  FaInstagram,
-  FaLinkedinIn,
-  FaXTwitter,
-} from "react-icons/fa6";
 import "./styles/SocialIcons.css";
+import BrandLogo, { socials } from "./BrandLogo";
 import { TbNotes } from "react-icons/tb";
 import { useEffect } from "react";
 import HoverLinks from "./HoverLinks";
@@ -13,7 +8,7 @@ const SocialIcons = () => {
   useEffect(() => {
     const social = document.getElementById("social") as HTMLElement;
 
-    social.querySelectorAll("span").forEach((item) => {
+    social.querySelectorAll(":scope > span").forEach((item) => {
       const elem = item as HTMLElement;
       const link = elem.querySelector("a") as HTMLElement;
 
@@ -59,26 +54,13 @@ const SocialIcons = () => {
   return (
     <div className="icons-section">
       <div className="social-icons" data-cursor="icons" id="social">
-        <span>
-          <a href="https://github.com/Deepak-k21" target="_blank">
-            <FaGithub />
-          </a>
-        </span>
-        <span>
-          <a href="https://www.linkedin.com/in/deepak-k-e/" target="_blank">
-            <FaLinkedinIn />
-          </a>
-        </span>
-        <span>
-          <a href="https://x.com/Deepak132157721" target="_blank">
-            <FaXTwitter />
-          </a>
-        </span>
-        <span>
-          <a href="https://www.instagram.com/_d_e_e_p_a_k_2005?igsh=Z2Nlemt3bXZucDM1" target="_blank">
-            <FaInstagram />
-          </a>
-        </span>
+        {socials.map((s) => (
+          <span key={s.brand}>
+            <a href={s.href} target="_blank" rel="noreferrer" aria-label={s.label}>
+              <BrandLogo brand={s.brand} size={34} />
+            </a>
+          </span>
+        ))}
       </div>
       <a className="resume-button" href="/Deepak_Resume.pdf" target="_blank">
         <HoverLinks text="RESUME" />

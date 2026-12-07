@@ -9,7 +9,7 @@
 
 **A fully animated 3D portfolio showcasing my work as a Full Stack & AI/ML Developer.**
 
-[🌐 Live Demo](https://www.voltexsolution.com/) • [📧 Contact Me](mailto:deepak.k.aiml.2023@snsct.org) • [💼 LinkedIn](https://www.linkedin.com/in/deepak-k-e/)
+[🌐 Live Demo](https://www.voltexsolution.com/) • [📧 Contact Me](mailto:deepakkannika2@gmail.com) • [💼 LinkedIn](https://www.linkedin.com/in/deepak-k-e/)
 
 </div>
 
@@ -100,7 +100,7 @@ portfolio/
 [![GitHub](https://img.shields.io/badge/GitHub-Deepak--k21-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Deepak-k21)
 [![Instagram](https://img.shields.io/badge/Instagram-_d_e_e_p_a_k_2005-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_d_e_e_p_a_k_2005)
 [![X](https://img.shields.io/badge/X-@Deepak132157721-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Deepak132157721)
-[![Email](https://img.shields.io/badge/Email-deepak.k.aiml.2023@snsct.org-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deepak.k.aiml.2023@snsct.org)
+[![Email](https://img.shields.io/badge/Email-deepakkannika2@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deepakkannika2@gmail.com)
 
 </div>
 

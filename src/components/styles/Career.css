@@ -214,3 +214,16 @@
     justify-content: left;
   }
 }
+
+/* Year ranges in a smaller size so they fit beside the role. */
+.career-info h3.career-year-sm {
+  font-size: 30px;
+  line-height: 34px;
+  white-space: nowrap;
+}
+@media only screen and (max-width: 1024px) {
+  .career-info h3.career-year-sm {
+    font-size: 24px;
+    line-height: 28px;
+  }
+}

@@ -143,3 +143,36 @@ a:hover > .site-logo {
     width: 58px;
   }
 }
+
+/* Brand logo tiles for social links. */
+.brand-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 28%;
+  color: #fff;
+  box-shadow: 0 6px 18px -8px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  transition: transform 0.3s ease;
+}
+.brand-logo--github {
+  background: #f4f1f6;
+  color: #181717;
+}
+.brand-logo--linkedin {
+  background: #0a66c2;
+}
+.brand-logo--x {
+  background: #000;
+  border: 1px solid #3a3a3a;
+}
+.brand-logo--instagram {
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
+}
+.brand-logo--gmail {
+  background: #fff;
+  color: #ea4335;
+}
+a:hover > .brand-logo {
+  transform: scale(1.08);
+}

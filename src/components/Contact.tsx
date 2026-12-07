@@ -1,5 +1,6 @@
 import { MdArrowOutward, MdCopyright } from "react-icons/md";
 import "./styles/Contact.css";
+import BrandLogo, { socials } from "./BrandLogo";
 
 const Contact = () => {
   return (
@@ -10,8 +11,9 @@ const Contact = () => {
           <div className="contact-box">
             <h4>Email</h4>
             <p>
-              <a href="mailto:deepak.k.aiml.2023@snsct.org" data-cursor="disable">
-                deepak.k.aiml.2023@snsct.org
+              <a href="mailto:deepakkannika2@gmail.com" data-cursor="disable" className="contact-mail">
+                <BrandLogo brand="gmail" size={26} />
+                deepakkannika2@gmail.com
               </a>
             </p>
             <h4>Phone</h4>
@@ -23,38 +25,19 @@ const Contact = () => {
           </div>
           <div className="contact-box">
             <h4>Social</h4>
-            <a
-              href="https://github.com/Deepak-k21"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Github <MdArrowOutward />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/deepak-k-e/"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Linkedin <MdArrowOutward />
-            </a>
-            <a
-              href="https://x.com/Deepak132157721"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Twitter <MdArrowOutward />
-            </a>
-            <a
-              href="https://www.instagram.com/_d_e_e_p_a_k_2005?igsh=Z2Nlemt3bXZucDM1"
-              target="_blank"
-              data-cursor="disable"
-              className="contact-social"
-            >
-              Instagram <MdArrowOutward />
-            </a>
+            {socials.map((s) => (
+              <a
+                key={s.brand}
+                href={s.href}
+                target="_blank"
+                rel="noreferrer"
+                data-cursor="disable"
+                className="contact-social"
+              >
+                <BrandLogo brand={s.brand} size={30} />
+                {s.label} <MdArrowOutward />
+              </a>
+            ))}
           </div>
           <div className="contact-box">
             <h2>
