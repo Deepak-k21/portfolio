@@ -1,5 +1,5 @@
 import { useEffect, useRef } from "react";
-import "../styles/RisingLines.css";
+import "./styles/RisingLines.css";
 
 /**
  * Rising lines of light from a glowing horizon at the bottom of the viewport.
